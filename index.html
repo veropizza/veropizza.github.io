@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vero Pizza & Co. · Pizza napoletana contemporânea em Marília</title>
+<meta name="description" content="Vero Pizza & Co.: pizza napoletana contemporânea, massa de longa fermentação e farinha italiana 00. Delivery em Marília-SP, de quinta a segunda, das 18h30 às 23h.">
+<meta name="claude:search" content="Landing page v2 da Vero Pizza & Co., pizzaria napoletana contemporânea de Marília-SP que atende só por delivery. Visual claro e editorial, inspirado na La Braciera: hero em vídeo com título serifado centralizado, seção sobre a massa, destaques de sabores, seção sobre os fundadores Erika e Guilherme e rodapé com CNPJ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf8f5;--beige:#f1ece4;--ink:#241a17;--ink-2:#3d322d;--mut:#6f625a;
+  --wine:#8a1a20;--wine-d:#6d1218;--pink:#f6e3e1;--line:rgba(36,26,23,.14);
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:var(--sans);font-size:16px;line-height:1.6;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--wine);font-weight:500}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:52px;padding:0 30px;border-radius:2px;font:600 12.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid transparent;cursor:pointer;isolation:isolate;transition:color .25s,background .25s,border-color .25s}
+.btn .ar{display:inline-block;width:22px;height:1px;background:currentColor;position:relative;transition:width .25s}
+.btn .ar::after{content:"";position:absolute;right:0;top:-3px;width:6px;height:6px;border-top:1px solid currentColor;border-right:1px solid currentColor;transform:rotate(45deg)}
+.btn:hover .ar{width:32px}
+.btn-wine{background:var(--wine);color:#fff}
+.btn-wine::after{content:"";position:absolute;inset:4px;border:1px solid rgba(255,255,255,.28);border-radius:1px;pointer-events:none;transition:border-color .25s}
+.btn-wine:hover{background:var(--wine-d)}.btn-wine:hover::after{border-color:rgba(255,255,255,.5)}
+.btn-cream{background:#fbf4ea;color:var(--ink)}
+.btn-cream::after{content:"";position:absolute;inset:4px;border:1px solid rgba(36,26,23,.2);border-radius:1px;pointer-events:none}
+.btn-cream:hover{background:#fff}
+.btn-line{background:transparent;border-color:currentColor}
+.btn-line.dark{color:var(--ink);border-color:rgba(36,26,23,.45)}.btn-line.dark:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn-line.light{color:#fff;border-color:rgba(255,255,255,.6)}.btn-line.light:hover{background:#fff;color:var(--ink);border-color:#fff}
+:focus-visible{outline:2px solid var(--wine);outline-offset:3px}
+
+/* topo */
+.nav{position:fixed;inset:0 0 auto 0;z-index:30;background:rgba(36,26,23,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;transition:background .3s,color .3s,box-shadow .3s}
+.nav .wrap{display:flex;align-items:center;gap:28px;height:68px;width:min(1240px,100% - 40px)}
+.nav .logo{display:block;flex:none}
+.nav .logo img{height:38px;width:auto}
+.nav .logo .dark{display:none}
+.nav ul{list-style:none;display:flex;gap:30px;margin:0 auto 0 12px;padding:0}
+.nav ul a{text-decoration:none;font-size:15px;opacity:.92}
+.nav ul a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.nav .actions{display:flex;gap:10px;margin-left:auto}
+.nav .btn{min-height:42px;padding:0 22px;font-size:11.5px;gap:10px}.nav .btn::after{inset:3px}
+.nav.solid{background:rgba(250,248,245,.96);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.nav.solid .logo .light{display:none}.nav.solid .logo .dark{display:block}
+.nav.solid .btn-line{color:var(--ink);border-color:rgba(36,26,23,.45)}.nav.solid .btn-line:hover{background:var(--ink);color:#fff}
+@media (max-width:860px){.nav ul{display:none}.nav .actions .btn-line{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden;background:#1c1411;isolation:isolate}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(24,15,12,.5) 0%,rgba(24,15,12,.38) 40%,rgba(24,15,12,.66) 100%)}
+.hero .in{padding:120px 0 96px;width:min(820px,100% - 40px)}
+.hero h1{font-size:clamp(46px,8.4vw,100px);font-weight:500;letter-spacing:-.01em;text-wrap:balance}
+.hero h1 em{font-style:italic;font-weight:400}
+.hero .sub{margin:22px auto 34px;max-width:36ch;font:italic 400 clamp(20px,2.4vw,26px)/1.3 var(--serif);color:rgba(255,255,255,.92)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.hero .proof{margin-top:30px;font-size:14px;color:rgba(255,255,255,.85)}
+.hero .proof b{color:#ffc24a;letter-spacing:2px;font-weight:400;margin-right:8px}
+@media (prefers-reduced-motion:reduce){.hero video{display:none}.hero{background:#1c1411 url("assets/poster-land.jpg") center/cover no-repeat}}
+
+/* seção 1: a massa */
+.massa{padding:clamp(72px,9vw,120px) 0;background:var(--bg)}
+.massa .grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(32px,6vw,88px);align-items:center;width:min(1100px,100% - 40px);margin-inline:auto}
+.massa .photo{position:relative}
+.massa .photo img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:50% 50% 14px 14px / 38% 38% 14px 14px}
+.massa .seal{position:absolute;right:-6px;bottom:-14px;width:128px;height:128px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;text-align:center;font:500 11px/1.25 var(--sans);letter-spacing:.16em;text-transform:uppercase;transform:rotate(-8deg);padding:14px;box-shadow:0 10px 24px -10px rgba(36,26,23,.5)}
+.massa .seal strong{display:block;font:500 40px/1 var(--serif);letter-spacing:0;margin-bottom:4px}
+.massa h2{font-size:clamp(38px,5vw,62px);margin:14px 0 0;letter-spacing:-.01em}
+.massa h2 em{font-style:italic;font-weight:400}
+.massa .txt{margin:22px 0 28px;color:var(--ink-2);max-width:48ch;font-size:17px}
+.facts{list-style:none;margin:0 0 30px;padding:0;border-top:1px solid var(--line)}
+.facts li{display:grid;grid-template-columns:132px 1fr;gap:18px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.facts b{font:500 28px/1 var(--serif)}
+.facts span{color:var(--ink-2);font-size:15.5px}
+.massa .fund{font-size:14.5px;color:var(--mut);max-width:52ch;margin-bottom:28px}
+@media (max-width:860px){.massa .grid{grid-template-columns:1fr}.massa .photo{max-width:520px;margin-inline:auto;width:100%}}
+@media (max-width:420px){.facts li{grid-template-columns:1fr;gap:4px}}
+
+/* seção 2: destaques */
+.dest{padding:clamp(64px,8vw,104px) 0;background:var(--bg);border-top:1px solid var(--line)}
+.dest .head{text-align:center;margin-bottom:44px}
+.dest h2{font-size:clamp(34px,4.4vw,52px);margin-top:12px}
+.dest .head p{margin-top:12px;color:var(--mut)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;width:min(1000px,100% - 40px);margin-inline:auto}
+.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 2px rgba(36,26,23,.05),0 12px 30px -18px rgba(36,26,23,.25);display:flex;flex-direction:column}
+.card .im{aspect-ratio:4/3.3;overflow:hidden;background:var(--beige)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.card:hover img{transform:scale(1.04)}
+.card .tx{padding:20px 22px 24px}
+.card h3{font:600 17px/1.3 var(--sans);letter-spacing:0}
+.card p{margin-top:6px;font-size:14.5px;color:var(--mut)}
+.dest .more{text-align:center;margin-top:40px}
+.dest .note{margin-top:14px;text-align:center;font-size:14px;color:var(--mut)}
+@media (max-width:860px){.cards{grid-template-columns:1fr;max-width:460px}}
+
+
+/* avaliações Google */
+.aval{padding:clamp(64px,8vw,104px) 0;background:var(--bg);border-top:1px solid var(--line)}
+.aval .head{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center;justify-content:space-between;width:min(1100px,100% - 40px);margin:0 auto 32px}
+.aval h2{font-size:clamp(34px,4.4vw,52px);margin-top:12px}
+.aval .gbox{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 20px;text-decoration:none}
+.aval .gbox svg{width:30px;height:30px;flex:none}
+.aval .gbox .n{font:500 40px/1 var(--sans);color:#202124}
+.aval .gbox .st{color:#fbbc04;letter-spacing:2px;font-size:17px;line-height:1;display:block}
+.aval .gbox small{display:block;margin-top:3px;font-size:13px;color:#5f6368}
+.aval .gbox:hover small{text-decoration:underline}
+.aval .car{position:relative;width:min(1100px,100% - 40px);margin-inline:auto}
+.aval .track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 2px 8px;-webkit-overflow-scrolling:touch}
+.aval .track::-webkit-scrollbar{display:none}
+.aval .card{flex:0 0 calc((100% - 32px)/3);scroll-snap-align:start;background:#fff;border:1px solid #dadce0;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:12px;font-family:var(--sans);color:#202124}
+.aval .who{display:flex;align-items:center;gap:12px}
+.aval .av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#fff;font:500 18px/1 var(--sans);flex:none}
+.aval .who b{display:block;font-weight:500;font-size:15px;line-height:1.25}
+.aval .who small{display:block;font-size:12.5px;color:#5f6368}
+.aval .who svg{width:20px;height:20px;margin-left:auto;align-self:flex-start;flex:none}
+.aval .card .st{color:#fbbc04;letter-spacing:2px;font-size:16px;line-height:1}
+.aval .card p{font-size:15px;line-height:1.55;color:#3c4043;flex:1}
+.aval .nav-btn{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid #dadce0;background:#fff;color:#202124;box-shadow:0 2px 8px rgba(0,0,0,.14);cursor:pointer;display:grid;place-items:center;z-index:2;transition:opacity .2s}
+.aval .nav-btn:hover{background:#f1f3f4}.aval .nav-btn[disabled]{opacity:0;pointer-events:none}
+.aval .nav-btn.prev{left:-22px}.aval .nav-btn.next{right:-22px}
+.aval .nav-btn svg{width:20px;height:20px}
+.aval .dots{display:flex;gap:8px;justify-content:center;margin-top:18px}
+.aval .dots i{width:8px;height:8px;border-radius:50%;background:#dadce0;transition:background .2s,width .2s}
+.aval .dots i.on{background:var(--wine);width:22px;border-radius:4px}
+.aval .actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:32px}
+@media (max-width:900px){.aval .card{flex-basis:calc((100% - 16px)/2)}.aval .nav-btn.prev{left:-8px}.aval .nav-btn.next{right:-8px}}
+@media (max-width:620px){.aval .card{flex-basis:86%}.aval .nav-btn{display:none}}
+
+/* seção 3: por quem + pedir */
+.quem{padding:clamp(72px,9vw,120px) 0;background:var(--beige)}
+.quem .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:center;width:min(1060px,100% - 40px);margin-inline:auto}
+.quem h2{font-size:clamp(34px,4.4vw,52px);margin:14px 0 20px}
+.quem .txt{color:var(--ink-2);max-width:50ch;font-size:17px}
+.quem .txt + .txt{margin-top:14px}
+.quem h2 em{font-style:italic;font-weight:400}
+.quem .sig{margin-top:18px;font-size:16px}.quem .sig em{font:italic 500 24px var(--serif);margin-right:10px}.quem .sig span{color:var(--mut);font-size:14px}
+.quem blockquote{margin:28px 0 0;padding-left:20px;border-left:2px solid var(--wine);font:italic 400 clamp(22px,2.6vw,30px)/1.25 var(--serif);max-width:24ch;color:var(--ink)}
+.quem .pic img{width:100%;height:auto;aspect-ratio:4/4.6;object-fit:cover;object-position:50% 28%;border-radius:16px}
+.quem .pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;width:min(1060px,100% - 40px);margin:clamp(36px,5vw,56px) auto 0}
+.quem .pair img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:16px}
+.order{width:min(1060px,100% - 40px);margin:clamp(36px,5vw,56px) auto 0;background:var(--wine);color:#fff;border-radius:18px;padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:1.1fr .9fr;gap:28px 48px;align-items:center}
+.order h3{font-size:clamp(30px,3.8vw,44px)}
+.order h3 em{font-style:italic;font-weight:400}
+.order dl{margin:20px 0 0;max-width:360px}
+.order .row{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.22);font-size:15px}
+.order .row:last-child{border-bottom:0;opacity:.7}
+.order dt{margin:0}.order dd{margin:0;font-weight:500}
+.order .btns{display:grid;gap:12px;justify-items:start}
+.order .area{font-size:14px;opacity:.8;margin-top:4px}
+@media (max-width:860px){.quem .grid,.order{grid-template-columns:1fr}.quem .pic{order:-1}}
+@media (max-width:520px){.quem .pair{grid-template-columns:1fr}}
+
+/* rodapé */
+.foot{background:#1c1411;color:#f5ece0;padding:56px 0 32px}
+.foot .top{display:flex;flex-wrap:wrap;gap:28px 56px;justify-content:space-between;align-items:center;padding-bottom:30px;border-bottom:1px solid rgba(245,236,224,.14)}
+.foot .top img{height:58px;width:auto}
+.foot nav{display:flex;flex-wrap:wrap;gap:10px 28px}
+.foot nav a{font-size:14px;text-decoration:none;opacity:.85}
+.foot nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.foot .bottom{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center;padding-top:26px;font-size:14px;color:rgba(245,236,224,.72)}
+.foot .legal{display:grid;gap:3px}
+.foot .legal strong{font-weight:500;color:#f5ece0}
+.foot .by{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.foot .by img{height:32px;width:auto}
+</style>
+</head>
+<body id="topo">
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#topo" aria-label="Vero Pizza & Co.">
+      <img class="light" src="assets/logo-vero.png" alt="Vero Pizza & Co." width="66" height="38">
+      <img class="dark" src="assets/logo-vero-escuro.png" alt="" width="66" height="38">
+    </a>
+    <ul>
+      <li><a href="https://veropizza.mandarpedido.com" target="_blank" rel="noopener">Cardápio</a></li>
+      <li><a href="#a-massa">A massa</a></li>
+      <li><a href="#sabores">Sabores</a></li>
+      <li><a href="#avaliacoes">Avaliações</a></li>
+      <li><a href="#por-quem">Por quem</a></li>
+    </ul>
+    <div class="actions">
+      <a class="btn btn-line light" href="https://wa.me/5514997247654" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn btn-wine" href="https://veropizza.mandarpedido.com" target="_blank" rel="noopener">Cardápio</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-label="Vero Pizza & Co.">
+  <video autoplay muted loop playsinline preload="auto" poster="assets/poster-land.jpg" aria-hidden="true">
+    <source src="assets/hero-port.mp4" type="video/mp4" media="(max-width:760px)">
+    <source src="assets/hero-land.mp4" type="video/mp4">
+  </video>
+  <div class="in">
+    <h1>Pizza <em>napoletana</em> contemporânea.</h1>
+    <p class="sub">Massa de longa fermentação, farinha italiana 00 e ingredientes frescos, do nosso forno até a sua mesa.</p>
+    <div class="cta">
+      <a class="btn btn-wine" href="https://veropizza.mandarpedido.com" target="_blank" rel="noopener">Ver cardápio e pedir <i class="ar" aria-hidden="true"></i></a>
+      <a class="btn btn-line light" href="https://wa.me/5514997247654" target="_blank" rel="noopener">Pedir no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="massa" id="a-massa">
+  <div class="grid">
+    <div class="photo">
+      <img src="assets/massa.jpg" alt="Corte na borda de uma pizza napoletana da Vero mostrando o miolo aerado da massa, com calabresa e parmesão" width="1300" height="1950" loading="lazy" style="object-position:50% 24%">
+      <div class="seal"><span><strong>48h</strong>de fermentação</span></div>
+    </div>
+    <div>
+      <p class="eyebrow">A massa</p>
+      <h2>Tudo começa na <em>fermentação.</em></h2>
+      <p class="txt">A Vero faz pizza napoletana do jeito contemporâneo: massa leve, borda alta e bem assada, com ingredientes que respeitam o sabor de cada receita.</p>
+      <ul class="facts">
+        <li><b>48 horas</b><span>de fermentação, no mínimo, para uma massa leve e fácil de digerir.</span></li>
+        <li><b>Farinha 00</b><span>italiana, a base da borda macia e do miolo aerado.</span></li>
+        <li><b>Da Itália</b><span>farinha, molho de tomate e azeite importados, com ingredientes frescos por cima.</span></li>
+      </ul>
+      <p class="fund">Criada por Erika e Guilherme Neves, depois de cerca de sete anos vivendo na Europa.</p>
+      <a class="btn btn-line dark" href="https://veropizza.mandarpedido.com" target="_blank" rel="noopener">Ver cardápio <i class="ar" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</section>
+
+<section class="dest" id="sabores">
+  <div class="head wrap">
+    <p class="eyebrow">Do forno para a sua mesa</p>
+    <h2>Feita com tempo, entregue quente.</h2>
+    <p>Algumas das criações da casa. Sabores e valores de hoje estão sempre no cardápio online.</p>
+  </div>
+  <div class="cards">
+    <article class="card">
+      <div class="im"><img src="assets/mortadela-pistache.jpg" alt="Pizza com mortadela, burrata e pistache em caixa da Vero" width="900" height="1350" loading="lazy" style="object-position:50% 55%"></div>
+      <div class="tx"><h3>Mortadela, burrata e pistache</h3><p>Entregue na caixa da Vero, com a borda alta e dourada da massa napoletana.</p></div>
+    </article>
+    <article class="card">
+      <div class="im"><img src="assets/calabresa-caixa.jpg" alt="Pizza de calabresa com cebola roxa e parmesão na caixa da Vero" width="1600" height="1067" loading="lazy"></div>
+      <div class="tx"><h3>Calabresa, cebola roxa e parmesão</h3><p>Finalizada com parmesão ralado e microverdes.</p></div>
+    </article>
+    <article class="card">
+      <div class="im"><img src="assets/azeite-1.jpg" alt="Azeite aromatizado Vero sendo servido sobre a pizza" width="1067" height="1600" loading="lazy" style="object-position:60% 40%"></div>
+      <div class="tx"><h3>Azeite aromatizado Vero</h3><p>Para finalizar a pizza na mesa, ao seu gosto.</p></div>
+    </article>
+  </div>
+  <div class="more"><a class="btn btn-wine" href="https://veropizza.mandarpedido.com" target="_blank" rel="noopener">Ver cardápio completo <i class="ar" aria-hidden="true"></i></a></div>
+</section>
+
+<section class="aval" id="avaliacoes">
+  <div class="head">
+    <div>
+      <p class="eyebrow">Quem já pediu</p>
+      <h2>Avaliações no Google.</h2>
+    </div>
+    <a class="gbox" href="https://www.google.com/maps?cid=3013247129139245744" target="_blank" rel="noopener" aria-label="Ver as 19 avaliações da Vero no Google">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.6 5.9c4.4-4.1 7-10.1 7-17.6z"/><path fill="#FBBC05" d="M10.5 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.2.8-4.7l-7.900-6.100C.9 16.500 0 20.100 0 24s.9 7.500 2.600 10.800l7.900-6.100z"/><path fill="#34A853" d="M24 48c6.500 0 11.900-2.100 15.900-5.800l-7.600-5.900c-2.100 1.400-4.900 2.300-8.300 2.300-6.300 0-11.600-4.100-13.500-9.800l-7.900 6.100C6.500 42.600 14.600 48 24 48z"/></svg><span class="n">5,0</span><span><span class="st">★★★★★</span><small>19 avaliações no Google</small></span>
+    </a>
+  </div>
+  <div class="car">
+    <button class="nav-btn prev" type="button" aria-label="Avaliações anteriores" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+    <div class="track" id="avtrack" tabindex="0" aria-label="Avaliações de clientes no Google">
+      <article class="card">
+        <div class="who"><span class="av" style="background:#1a73e8">K</span><div><b>Kayk Carvalho</b><small>Avaliação no Google</small></div><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.6 5.9c4.4-4.1 7-10.1 7-17.6z"/><path fill="#FBBC05" d="M10.5 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.2.8-4.7l-7.900-6.100C.9 16.500 0 20.100 0 24s.9 7.500 2.600 10.800l7.900-6.100z"/><path fill="#34A853" d="M24 48c6.500 0 11.900-2.100 15.900-5.800l-7.600-5.900c-2.100 1.400-4.900 2.300-8.300 2.300-6.300 0-11.600-4.100-13.500-9.800l-7.900 6.100C6.500 42.600 14.600 48 24 48z"/></svg></div>
+        <div class="st" aria-label="5 estrelas">★★★★★</div>
+        <p>Melhor pizza de Marília, uma massa incrível, daquelas idênticas às que eu comi na Itália. Super recomendo, virei cliente fiel.</p>
+      </article>
+      <article class="card">
+        <div class="who"><span class="av" style="background:#e37400">V</span><div><b>Vitor Cortez</b><small>Local Guide · 14 avaliações</small></div><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.6 5.9c4.4-4.1 7-10.1 7-17.6z"/><path fill="#FBBC05" d="M10.5 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.2.8-4.7l-7.900-6.100C.9 16.500 0 20.100 0 24s.9 7.500 2.600 10.800l7.900-6.100z"/><path fill="#34A853" d="M24 48c6.500 0 11.900-2.100 15.900-5.800l-7.600-5.900c-2.100 1.400-4.900 2.300-8.300 2.300-6.300 0-11.600-4.100-13.500-9.800l-7.900 6.100C6.500 42.600 14.600 48 24 48z"/></svg></div>
+        <div class="st" aria-label="5 estrelas">★★★★★</div>
+        <p>A característica das pizzas me fez lembrar muito as que já provei na Europa. Parabéns, ganhou um cliente!</p>
+      </article>
+      <article class="card">
+        <div class="who"><span class="av" style="background:#188038">G</span><div><b>Guilherme Kumizaki</b><small>Local Guide · 17 avaliações</small></div><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.6 5.9c4.4-4.1 7-10.1 7-17.6z"/><path fill="#FBBC05" d="M10.5 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.2.8-4.7l-7.900-6.100C.9 16.500 0 20.100 0 24s.9 7.500 2.600 10.800l7.900-6.100z"/><path fill="#34A853" d="M24 48c6.500 0 11.900-2.100 15.900-5.800l-7.600-5.900c-2.100 1.400-4.900 2.300-8.300 2.300-6.300 0-11.600-4.100-13.500-9.800l-7.900 6.100C6.500 42.600 14.600 48 24 48z"/></svg></div>
+        <div class="st" aria-label="5 estrelas">★★★★★</div>
+        <p>Pizza maravilhosa, perfeita para acompanhar um vinho! Usam bons ingredientes, tudo na medida certa!</p>
+      </article>
+      <article class="card">
+        <div class="who"><span class="av" style="background:#a142f4">E</span><div><b>Edgar Arquitetura</b><small>Avaliação no Google</small></div><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.6 5.9c4.4-4.1 7-10.1 7-17.6z"/><path fill="#FBBC05" d="M10.5 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.2.8-4.7l-7.900-6.100C.9 16.500 0 20.100 0 24s.9 7.500 2.600 10.800l7.900-6.100z"/><path fill="#34A853" d="M24 48c6.500 0 11.900-2.100 15.900-5.800l-7.600-5.900c-2.100 1.400-4.900 2.300-8.300 2.300-6.300 0-11.600-4.100-13.500-9.800l-7.900 6.100C6.500 42.600 14.600 48 24 48z"/></svg></div>
+        <div class="st" aria-label="5 estrelas">★★★★★</div>
+        <p>Excelentes pizzas! Sabores fantásticos, excelentes ingredientes. A massa é o diferencial: agilidade e cuidado até na entrega!</p>
+      </article>
+      <article class="card">
+        <div class="who"><span class="av" style="background:#d93025">L</span><div><b>Leila Montanha</b><small>Avaliação no Google</small></div><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.6 5.9c4.4-4.1 7-10.1 7-17.6z"/><path fill="#FBBC05" d="M10.5 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.2.8-4.7l-7.900-6.100C.9 16.500 0 20.100 0 24s.9 7.500 2.600 10.800l7.900-6.100z"/><path fill="#34A853" d="M24 48c6.500 0 11.900-2.100 15.900-5.800l-7.600-5.900c-2.100 1.400-4.900 2.300-8.300 2.300-6.300 0-11.600-4.100-13.500-9.800l-7.900 6.100C6.500 42.600 14.600 48 24 48z"/></svg></div>
+        <div class="st" aria-label="5 estrelas">★★★★★</div>
+        <p>A melhor pizza de Marília, tanto em sabor quanto em serviço! Sou cliente fiel e recomendo!</p>
+      </article>
+      <article class="card">
+        <div class="who"><span class="av" style="background:#12b5cb">A</span><div><b>Aline Verdi</b><small>Avaliação no Google</small></div><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.6 5.9c4.4-4.1 7-10.1 7-17.6z"/><path fill="#FBBC05" d="M10.5 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.2.8-4.7l-7.900-6.100C.9 16.500 0 20.100 0 24s.9 7.500 2.600 10.800l7.900-6.100z"/><path fill="#34A853" d="M24 48c6.500 0 11.900-2.100 15.900-5.800l-7.600-5.900c-2.100 1.400-4.900 2.300-8.300 2.300-6.300 0-11.600-4.100-13.500-9.800l-7.900 6.100C6.500 42.600 14.600 48 24 48z"/></svg></div>
+        <div class="st" aria-label="5 estrelas">★★★★★</div>
+        <p>Melhor pizza da cidade, sem dúvidas!!!</p>
+      </article>
+      <article class="card">
+        <div class="who"><span class="av" style="background:#5f6368">L</span><div><b>Luis Cesar Pereira</b><small>Local Guide · 254 avaliações</small></div><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.6 5.9c4.4-4.1 7-10.1 7-17.6z"/><path fill="#FBBC05" d="M10.5 28.7c-.5-1.4-.8-3-.8-4.7s.3-3.2.8-4.7l-7.900-6.100C.9 16.500 0 20.100 0 24s.9 7.500 2.600 10.800l7.900-6.100z"/><path fill="#34A853" d="M24 48c6.500 0 11.900-2.100 15.900-5.800l-7.600-5.900c-2.100 1.400-4.900 2.300-8.300 2.300-6.300 0-11.600-4.100-13.500-9.800l-7.900 6.100C6.500 42.600 14.600 48 24 48z"/></svg></div>
+        <div class="st" aria-label="5 estrelas">★★★★★</div>
+        <p>A pizza é maravilhosa e muito diferenciada das pizzas normais que existem no mercado. É tudo feito com muito capricho. Virei cliente e recomendo demais!</p>
+      </article>
+    </div>
+    <button class="nav-btn next" type="button" aria-label="Próximas avaliações"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+    <div class="dots" id="avdots" aria-hidden="true"></div>
+  </div>
+  <div class="actions">
+    <a class="btn btn-wine" href="https://www.google.com/maps?cid=3013247129139245744" target="_blank" rel="noopener">Ver todas no Google <i class="ar" aria-hidden="true"></i></a>
+    <a class="btn btn-line dark" href="https://www.google.com/maps?cid=3013247129139245744" target="_blank" rel="noopener">Avaliar a Vero</a>
+  </div>
+</section>
+
+<section class="quem" id="por-quem">
+  <div class="grid">
+    <div>
+      <p class="eyebrow">Por quem</p>
+      <h2>Sete anos de Europa. <em>Uma pizza nossa.</em></h2>
+      <p class="txt">Por quase sete anos, a Europa foi a nossa casa. Em cada viagem, uma curiosidade nos acompanhava: descobrir restaurantes, experimentar sabores e entender a relação de cada cultura com a comida. Dividimos mesas com gente do mundo inteiro, e isso nos ensinou a valorizar os pequenos detalhes.</p>
+      <p class="txt">Na cozinha italiana, encontramos uma filosofia que virou nossa: menos é mais. Ingrediente de qualidade, respeito à origem e cada sabor falando por si.</p>
+      <p class="txt">Ao voltar ao Brasil, trouxemos mais do que lembranças: trouxemos a vontade de transformar tudo isso em algo nosso. Assim nasceu a Vero. A pizza napoletana é o nosso ponto de partida, mas não o nosso limite. Estamos só começando.</p>
+      <p class="txt sig"><em>Benvenuti alla Vero!</em> <span>Erika e Guilherme</span></p>
+      <blockquote>Feita com tempo. Feita para virar memória.</blockquote>
+    </div>
+    <div class="pic"><img src="assets/casal-retrato.jpg" alt="Erika e Guilherme Neves, fundadores da Vero Pizza & Co." width="900" height="1350" loading="lazy"></div>
+  </div>
+  <div class="pair">
+    <img src="assets/casal-luz.jpg" alt="Guilherme sorrindo ao lado de Erika, em retrato com luz quente" width="1400" height="933" loading="lazy" style="object-position:40% 40%">
+    <img src="assets/casal-costas.jpg" alt="Erika e Guilherme sorrindo, de costas um para o outro" width="1400" height="933" loading="lazy">
+  </div>
+  <div class="order" id="pedir">
+    <div>
+      <h3>Escolha no cardápio. <em>A gente leva.</em></h3>
+      <dl>
+        <div class="row"><dt>Quinta a segunda</dt><dd>18h30 às 23h</dd></div>
+        <div class="row"><dt>Terça e quarta</dt><dd>Fechado</dd></div>
+      </dl>
+    </div>
+    <div class="btns">
+      <a class="btn btn-cream" href="https://veropizza.mandarpedido.com" target="_blank" rel="noopener">Abrir cardápio <i class="ar" aria-hidden="true"></i></a>
+      <a class="btn btn-line light" href="https://wa.me/5514997247654" target="_blank" rel="noopener">WhatsApp (14) 99724-7654</a>
+      <p class="area">Atendimento exclusivo por delivery, em Marília-SP.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="top">
+      <img src="assets/logo-vero.png" alt="Vero Pizza & Co." width="101" height="58">
+      <nav aria-label="Contato">
+        <a href="https://veropizza.mandarpedido.com" target="_blank" rel="noopener">Cardápio</a>
+        <a href="https://wa.me/5514997247654" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.instagram.com/veropizza.co/" target="_blank" rel="noopener">@veropizza.co</a>
+      </nav>
+    </div>
+    <div class="bottom">
+      <div class="legal">
+        <strong>Vero Pizza & Co.</strong>
+        <span>CNPJ 68.548.559/0001-94</span>
+        <span>Marília-SP · Delivery de quinta a segunda, 18h30 às 23h</span>
+      </div>
+      <div class="by"><span>Desenvolvido por</span><img src="assets/logo-king-branca.png" alt="KING Marketing" width="56" height="32"></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){var n=document.getElementById('nav');function f(){n.classList.toggle('solid',window.scrollY>40)}f();window.addEventListener('scroll',f,{passive:true})})();
+(function(){var t=document.getElementById('avtrack');if(!t)return;var p=document.querySelector('.aval .prev'),n=document.querySelector('.aval .next'),d=document.getElementById('avdots'),cs=t.children,k=cs.length;
+function step(){return cs[0].getBoundingClientRect().width+16}
+function build(){var m=t.scrollWidth-t.clientWidth,c=Math.max(1,Math.ceil(m/step()-.05)+1);if(d.children.length!==c){d.innerHTML='';for(var i=0;i<c;i++)d.appendChild(document.createElement('i'))}}
+function upd(){build();var m=t.scrollWidth-t.clientWidth,x=t.scrollLeft;p.disabled=x<4;n.disabled=x>m-4;var ds=d.children,idx=x>m-4?ds.length-1:Math.min(ds.length-1,Math.round(x/step()));for(var i=0;i<ds.length;i++)ds[i].className=i===idx?'on':''}
+p.onclick=function(){t.scrollBy({left:-step(),behavior:'smooth'})};n.onclick=function(){t.scrollBy({left:step(),behavior:'smooth'})};
+t.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
+t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();n.click()}if(e.key==='ArrowLeft'){e.preventDefault();p.click()}})})();
+</script>
+</body>
+</html>
